@@ -9,5 +9,5 @@
 3. After you make an initial order as subscription, you can see _Automatic Payments_ generated in your buyer PayPal settings.
 4. Before you create the following orders with the billing attempt, make inactive the automatic payment for your store above.
 5. No following orders are created due to the PayPal payment agree disabled and now you see those errors in Shopify API.
-6. **Note that the response of the create**
+6. **Note that the response of `subscriptionBillingAttemptCreate` mutation has no error code (due to some time lag) like the latest orders so you need to query the billing attempts a few seconds later which has the error information to handle the next action.**
 
