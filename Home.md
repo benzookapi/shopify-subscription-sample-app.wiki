@@ -4,10 +4,10 @@
 # Payment error testing with PayPal
 [Demo](https://github.com/benzookapi/shopify-subscription-sample-app/assets/899580/5ab4449d-78fb-4aa3-bc43-6d10879817f8)
 ## Steps
-1. Install your app to **LIVE** Shopify store (dev. stores cannot use PayPal).
+1. Install your app to a **LIVE** Shopify store (dev. stores cannot use PayPal).
 2. Setup your **LIVE** PayPal business account (for your store payment settings) and personal (for your test buyer).
 3. After you make an initial order as subscription, you can see _Automatic Payments_ generated in your buyer PayPal settings.
-4. Before you create the following orders with the billing attempt, make inactive the automatic payment for your store above.
-5. No following orders are created due to the PayPal payment agree disabled and now you see those errors in Shopify API.
+4. Before you create the next order with the billing attempt, make the automatic payment for your store **INACTIVE**.
+5. Click [Make a billing attempt], but no orders are created due to the PayPal payment agree disabled and now you see a payment error in the contract query API response.
 6. **Note that the response of `subscriptionBillingAttemptCreate` mutation has no error code (due to some time lag) like the latest orders so you need to query the billing attempts a few seconds later which has the error information to handle the next action.**
 
