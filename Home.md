@@ -9,5 +9,5 @@
 3. After you make an initial order as subscription, you can see _Automatic Payments_ generated in your buyer PayPal settings.
 4. Before you create the next order with the billing attempt associated with the PayPal account above, make the automatic payment for your store **INACTIVE**.
 5. Click [Make a billing attempt], but no orders are created due to the PayPal payment agreement disabled and now you see a payment error in the contract query API response.
-6. **Note that the response of `subscriptionBillingAttemptCreate` mutation has no error code (due to some time lag) like the latest orders so you need to query the billing attempts a few seconds later which has the error information to handle the next action.**
+6. **Note that the response of `subscriptionBillingAttemptCreate` mutation has no error code (due to some time lag), so you need to query the billing attempts a few seconds later which has the error information to handle the next action.**
 
