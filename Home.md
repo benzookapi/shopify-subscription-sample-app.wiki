@@ -3,7 +3,7 @@
 
 # Customer my page for contract management
 [Demo](https://github.com/benzookapi/shopify-subscription-sample-app/assets/899580/84b2a6e7-9403-46be-94ac-12853e6dd896)
-Used APIs:
+## Used APIs
 - [subscriptionDraftLineAdd](https://shopify.dev/docs/api/admin-graphql/unstable/mutations/subscriptionDraftLineAdd)
 - [subscriptionDraftLineUpdate](https://shopify.dev/docs/api/admin-graphql/unstable/mutations/subscriptionDraftLineUpdate)
 - [subscriptionDraftLineRemove](https://shopify.dev/docs/api/admin-graphql/unstable/mutations/subscriptionDraftLineRemove)
